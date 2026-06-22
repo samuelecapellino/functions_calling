@@ -6,12 +6,11 @@ import chainlit as cl
 from dotenv import load_dotenv
 from tools import CourseInfoTool, ScheduleTool, BookingTool  
 
-# Caricamento delle variabili d'ambiente dal file .env
+
 load_dotenv()
 
-# Configurazione delle chiavi API e ID necessari
-# Queste variabili vengono recuperate dall'ambiente dopo essere state caricate dal file .env
-OPENAI_KEY = os.getenv('OPENAI_KEY')     # Chiave API di OpenAI
+
+OPENAI_KEY = os.getenv('OPENAI_KEY')     
 
 client = OpenAI(api_key=OPENAI_KEY)
 

@@ -3,7 +3,7 @@ from typing import Dict, List, Optional
 
 class CourseInfoTool:
     def __init__(self):
-        # Simulazione di un database dei corsi
+       
         self.courses = {
             "cucina_base": {
                 "name": "Cucina Base",
@@ -50,7 +50,7 @@ class CourseInfoTool:
 
 class ScheduleTool:
     def __init__(self):
-        # Simulazione di un database delle classi
+        
         self.classes = [
             {
                 "course_name": "Cucina Base",
@@ -105,7 +105,7 @@ class ScheduleTool:
 
 class BookingTool:
     def __init__(self):
-        # Simulazione di un database delle disponibilità dei docenti
+        
         self.available_slots = [
             {
                 "teacher_id": "T001",

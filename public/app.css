@@ -1,3 +1,38 @@
 .step .bg-accent .message-content {
-    color: hsl(220 70% 13%);
+    color: hsl(600 10% 10%);
+}
+
+
+#webchat-input-container,
+.MuiInputBase-root,
+[role="textarea"] {
+    background-color: hsl(212 100% 47%);
+    color: #ffffff;
+}
+
+
+/* 1. DARK MODE  */
+.dark #submit-button,
+.dark [type="submit"] {
+    background-color: #ffffff;
+    color: hsl(212 100% 47%);
+}
+
+.dark #submit-button svg,
+.dark [type="submit"] svg {
+    fill: hsl(212 100% 47%);
+    stroke: hsl(212 100% 47%);
+}
+
+/* 2. LIGHT MODE */
+html:not(.dark) #submit-button,
+html:not(.dark) [type="submit"] {
+    background-color: hsl(212 100% 47%) !important;
+    color: #ffffff !important;
+}
+
+html:not(.dark) #submit-button svg,
+html:not(.dark) [type="submit"] svg {
+    fill: #ffffff;
+    stroke: #ffffff;
 }
