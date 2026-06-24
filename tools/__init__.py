@@ -23,13 +23,13 @@ TOOLS = [
                 "type": "function",
                 "function": {
                     "name": "get_course_info",
-                    "description": "Ottiene informazioni su un corso specifico",
+                    "description": "Ottiene informazioni dettagliate su un servizio cloud o una soluzione architetturale di Nexis Cloud",
                     "parameters": {
                         "type": "object",
                         "properties": {
                             "course_name": {
                                 "type": "string",
-                                "description": "Nome del corso"
+                                "description": "Nome del servizio cloud o della soluzione d'interesse"
                             }
                         },
                         "required": ["course_name"]
@@ -40,13 +40,13 @@ TOOLS = [
                 "type": "function",
                 "function": {
                     "name": "get_upcoming_classes",
-                    "description": "Ottiene le date delle prossime classi in partenza",
+                    "description": "Ottiene le date dei prossimi webinar, workshop tecnici o sessioni di formazione cloud in partenza",
                     "parameters": {
                         "type": "object",
                         "properties": {
                             "course_name": {
                                 "type": "string",
-                                "description": "Nome del corso (opzionale)"
+                                "description": "Nome del webinar o del workshop (opzionale)"
                             },
                             "start_date": {
                                 "type": "string",
@@ -60,13 +60,13 @@ TOOLS = [
                 "type": "function",
                 "function": {
                     "name": "book_consultation",
-                    "description": "Prenota una video chiamata con un docente",
+                    "description": "Prenota una sessione di consulenza o una video chiamata tecnica con un Cloud Architect di Nexis Cloud",
                     "parameters": {
                         "type": "object",
                         "properties": {
                             "date": {
                                 "type": "string",
-                                "description": "Data desiderata (formato YYYY-MM-DD)"
+                                "description": "Data desiderata per la consulenza (formato YYYY-MM-DD)"
                             },
                             "time": {
                                 "type": "string",
@@ -74,7 +74,7 @@ TOOLS = [
                             },
                             "teacher_id": {
                                 "type": "string",
-                                "description": "ID del docente (opzionale)"
+                                "description": "ID del Cloud Architect o del consulente specifico (opzionale)"
                             }
                         },
                         "required": ["date", "time"]
@@ -124,7 +124,7 @@ def on_chat_start():
     cl.user_session.set("messages", [ 
         {
             "role": "developer", 
-            "content": f"Sei un assistente specializzato in corsi di cucina. Ricordati che siamo nel 2025, oggi e' il {today}"
+            "content": f"Sei l'assistente virtuale ufficiale di Nexis Cloud (payoff: 'Innovating the future of cloud'). Il tuo compito è aiutare i clienti a esplorare i nostri servizi cloud, i workshop tecnici, i webinar di formazione e prenotare consulenze con i nostri Cloud Architect. Sii professionale, tecnologico e orientato al futuro dell'innovazione IT. Ricordati che siamo nel 2026, oggi e' il {today}"
         }
     ])
     
